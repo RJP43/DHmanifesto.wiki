@@ -9,4 +9,6 @@ Not [just] haphazardly - but Reaching[.| and| to be] Observed.
 What you are about to read   
 `+` is as much of a question as it is an answer,  
 `+` is as much of a gathering of my|our data as it is a distribution of it,   
-`+` is as much of me as it is of each and every one of **_YOU_**     
+`+` is as much of me as it is of each and every one of **_YOU_**.    
+  
+     
