@@ -3,7 +3,7 @@
 > Please consume bit byte bit.   
      
 I wish I could define for you what this will be~~e~~.   
-What I know for sure is that she, like myself, is of|in **many** bits.   
+What I know for sure is that _she_, like myself, is of|in **many** bits.   
 _Scattered._  
 Not [just] haphazardly - but Reaching[.| and| to be] Observed.  
 What you are about to read   
