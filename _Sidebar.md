@@ -1,9 +1,10 @@
-**[Welcome to my|our DH Manifesto.](https://github.com/RJP43/DHmanifesto/wiki)**
+**[Welcome to a DH Manifesto.](https://github.com/RJP43/DHmanifesto/wiki)**
 
-_Would you consider me your..._   
-**[Teacher]()**?    
-**[Student]()**?    
-**[Neighbor](http://bit.ly/WhyMuddle)**?   
-**[Friend]()**?  
+_Am I... **|** Are you..._   
+    
+**[a Teacher]()**?    
+**[a Student]()**?    
+**[a Neighbor](http://bit.ly/WhyMuddle)**?   
+**[a Friend]()**?  
 
-_or perhaps I am a [**stranger**]()_?  
+_or perhaps [**a stranger**]()_?  
