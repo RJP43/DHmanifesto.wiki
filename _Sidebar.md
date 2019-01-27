@@ -1,6 +1,9 @@
-[Welcome to my|our DH Manifesto.](https://github.com/RJP43/DHmanifesto/wiki)
+# [Welcome to my|our DH Manifesto.](https://github.com/RJP43/DHmanifesto/wiki)
 
-please select the role you best identify me with:    
- [Teacher]()  
- [Learner]()  
- [Friend]()  
+Please decide. Are you my:     
+ ## [Teacher]()?    
+ ## [Learner]()?    
+ ## [Neighbor](http://bit.ly/WhyMuddle)?   
+ ## [Friend]()?  
+
+or have we never met, [stranger]()?  
